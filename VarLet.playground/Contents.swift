@@ -1,20 +1,16 @@
-import UIKit
+// var: a variable. Its value can change later.
+var greeting = "Hello, playground"
+greeting = "Hello Swift"
+print(greeting)
 
-var str = "Hello, playground"
+var number = 123
+number = 33
+print(number)
 
-var deneme = 123 // sabit değerleri
+// let: a constant. Its value cannot change after it is set.
+let decimal = 12.34
+print(decimal)
 
-str = "Hello Swift"
-
-
-deneme = 33
-
-
-// var : değiştirilebilir değerlere sahiptir.
-
-// let : constant sabit değerlerdir daha sonradan değiştirilemezler.
-
-
-var string : String = "Halil"
-
-let sayi = 12.34
+// The type is usually inferred, but you can also write it.
+let name: String = "Halil"
+print(name)
