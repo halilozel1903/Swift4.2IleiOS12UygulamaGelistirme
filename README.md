@@ -8,6 +8,8 @@ Notes from learning iOS app development with Swift. The project started with Swi
 | --- | --- |
 | [VarLet](VarLet.playground/Contents.swift) | Variables (`var`), constants (`let`) and type annotations |
 
+<img src="docs/screenshots/output.png" width="562" alt="Terminal with the output of swift VarLet.playground/Contents.swift">
+
 ## Run
 
 Open `VarLet.playground` in Xcode, or run it from the terminal:
